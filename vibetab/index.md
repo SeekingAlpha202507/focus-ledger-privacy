@@ -1,6 +1,6 @@
 # VibeTab — Privacy Policy
 
-_Last updated: 28 December 2026_
+_Last updated: 30 December 2026_
 
 VibeTab is a browser extension that replaces the new tab page with a start page showing a daily wallpaper, a search box, widgets and shortcuts to your sites. This policy explains what data the extension handles and where it goes.
 
@@ -10,7 +10,7 @@ Your layout, notes and settings stay in your browser. VibeTab has no accounts, n
 
 ## Data stored on your device
 
-The following is kept in the extension's local storage in your browser: your shortcuts, folders and layout, your notes, your settings (including the weather city, working hours and, if you enter it, your salary, which is used only to calculate the countdown card), and temporary copies of weather, trends and wallpaper information. None of your notes, salary or layout is sent anywhere.
+The following is kept in the extension's local storage in your browser: your shortcuts, folders and layout, your notes, any quotes you write, your settings (including the weather city, working hours and, if you enter it, your salary, which is used only to calculate the countdown card), and temporary copies of weather, trends and wallpaper information. None of your notes, salary or layout is sent anywhere. A quote is sent only to your search engine, and only when you click it.
 
 ## Data sent to other sites
 
@@ -22,7 +22,7 @@ Like any web request, these requests also reveal your IP address and browser typ
 |---|---|---|
 | Weather | Open-Meteo (open-meteo.com) | The coordinates of the city you chose. When you look up a city or switch the interface language, also its name or place ID. Nothing is sent until you look up a city. The extension does not read your device's location. |
 | Search suggestions | Google, or Baidu if you choose it, once you have allowed it | The text you type in the search box, as you type. |
-| Search | Your browser's default search engine, or the one you select | The text you submit. |
+| Search | Your browser's default search engine, or the one you select | The text you submit, or the quote you click. |
 | Wallpaper | Bing (bing.com) | The region you chose for wallpapers. On by default. |
 | Trends | The sources you turned on: Weibo, Zhihu, Baidu, Bilibili, Douyin, trends24.in, Google Trends, Hacker News (hn.algolia.com) or Bluesky | A request for the public list. For Google Trends and trends24.in, also the region you chose. Nothing about you is added. |
 
